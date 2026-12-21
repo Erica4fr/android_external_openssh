@@ -37,7 +37,7 @@ HostKey /data/ssh/ssh_host_dsa_key
 
 #LoginGraceTime 2m
 #PermitRootLogin yes
-#StrictModes yes
+StrictModes no
 #MaxAuthTries 6
 #MaxSessions 10
 
